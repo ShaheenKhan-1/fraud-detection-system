@@ -1,0 +1,11 @@
+kagglehub
+pandas
+numpy
+scikit-learn
+xgboost
+joblib
+streamlit
+matplotlib
+seaborn
+google-genai
+python-dotenv

@@ -1,0 +1,24 @@
+{
+  "logistic_regression": {
+    "accuracy": 94.72,
+    "precision": 2.25,
+    "recall": 93.91,
+    "f1": 4.39,
+    "pr_auc": 0.5437,
+    "roc_auc": 0.9891,
+    "false_alarms": 100568,
+    "missed_frauds": 150,
+    "caught_frauds": 2314
+  },
+  "xgboost": {
+    "accuracy": 100.0,
+    "precision": 97.04,
+    "recall": 99.63,
+    "f1": 98.32,
+    "pr_auc": 0.9979,
+    "roc_auc": 0.9996,
+    "false_alarms": 75,
+    "missed_frauds": 9,
+    "caught_frauds": 2455
+  }
+}
