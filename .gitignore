@@ -4,3 +4,4 @@ __pycache__/
 .env
 gemini.env
 .streamlit/secrets.toml
+.vscode/
