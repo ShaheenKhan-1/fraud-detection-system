@@ -97,15 +97,3 @@ python eda.py
 ```bash
 streamlit run app.py
 ```
-
----
-
-## Cloud Deployment (Streamlit Community Cloud)
-
-1. Push this repository to GitHub (`.gitignore` automatically keeps `.env` and raw `.csv` files private).
-2. Open [share.streamlit.io](https://share.streamlit.io), select your repository, and set **`app.py`** as the main file.
-3. Under **Advanced settings**, choose **Python 3.12**, add your API key in **Secrets**:
-   ```toml
-   GEMINI_API_KEY = "your-google-ai-studio-api-key"
-   ```
-4. Click **Deploy**.
